@@ -2,6 +2,16 @@
 
 An automated n8n workflow that routes incoming support emails to the right team, sends instant confirmations, and tracks response SLAs.
 
+## 🎬 Demo
+
+[**Watch the walkthrough**](./demo/walkthrough.mp4) — 1m12s showing a real run through this workflow, step by step.
+
+<video src="./demo/walkthrough.mp4" controls width="100%"></video>
+
+The video is rendered from the workflow JSON in this repo, so the graph on screen is the graph you import. Each node reports what it actually produced: the payload that arrives, and the result it emits.
+
+---
+
 ## Features
 
 - **AI-powered classification:** Reads incoming emails and categorizes by type (billing, technical, account, sales, general) and priority (urgent, high, normal, low).
